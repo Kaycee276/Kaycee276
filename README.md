@@ -10,6 +10,13 @@ Fullstack, Web3, and AI systems engineer based in Lagos, Nigeria. I build autono
 
 [Portfolio](https://izuaba.xyz) · [LinkedIn](https://linkedin.com/in/kcdeblocksmith) · [X](https://twitter.com/kc_deblocksmith) · [GitHub](https://github.com/Kaycee276)
 
+## Currently working on
+
+- **[Cicero](https://github.com/Kaycee276/cicero):** the RainbowKit for shielded Zcash. Drop-in wallet connection and multi-wallet state for React and Next.js apps. Won 1st place at the IWB BlockchainUNN Hackathon 2026. [Live demo](https://cicero.izuaba.xyz)
+- **[Ziro](https://ziro.surf):** a skills marketplace for AI agents on Stellar. SKILL.md files are free, and every call to a skill's endpoint is paid in USDC over x402, straight to the creator. Live on testnet. [GitHub](https://github.com/ziro-hq)
+- **[Chesster](https://github.com/Kaycee276/Chesster):** two-player chess on Stellar, with Soroban escrow contracts for wagering tokens on matches.
+- **[Blue Stellar](https://github.com/blue-stellar):** a TypeScript SDK for Stellar and Soroban apps, with passkey smart accounts, gasless fee bumps, automatic trustlines, React hooks and drop-in UI. [Live demo](https://blue.izuaba.xyz)
+
 ## Featured projects
 
 <details>
