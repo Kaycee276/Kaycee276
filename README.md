@@ -17,33 +17,6 @@ Fullstack, Web3, and AI systems engineer based in Lagos, Nigeria. I build autono
 - **[Chesster](https://github.com/Kaycee276/Chesster):** two-player chess on Stellar, with Soroban escrow contracts for wagering tokens on matches.
 - **[Blue Stellar](https://github.com/blue-stellar):** a TypeScript SDK for Stellar and Soroban apps, with passkey smart accounts, gasless fee bumps, automatic trustlines, React hooks and drop-in UI. [Live demo](https://blue.izuaba.xyz)
 
-## Featured projects
-
-<details>
-<summary>Project overview</summary>
-
-Autonomous agents · Stellar smart contracts · Fullstack applications
-
-</details>
-
-### [KeeperHub Agent Platform](https://github.com/Kaycee276/kp)
-
-An onchain AI agent platform for executing transactions across EVM and Solana through natural language. It supports CLI, web, and Telegram interfaces and was built for The Last Mile Hackathon.
-
-**Technologies:** Next.js, TypeScript, LangChain, Gemini AI, KeeperHub
-
-### [Chesster — Onchain Stellar Chess](https://github.com/Kaycee276/Chesster)
-
-A two-player chess game built on Stellar. Soroban smart contracts support token wagering and match escrow.
-
-**Technologies:** Rust, Soroban, Stellar SDK, React, Node.js, Supabase
-
-### [bet-form — Tactical Prediction Protocol](https://github.com/Kaycee276/bet-form)
-
-A football prediction protocol on Stellar, with Soroban contracts for contest pools, automated scoring, and USDC payouts.
-
-**Technologies:** Rust, Soroban, Stellar, TypeScript, Next.js
-
 ## Skills
 
 - **Languages:** TypeScript, JavaScript, Rust, Solidity, Python, Java, SQL
